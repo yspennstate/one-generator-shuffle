@@ -1,5 +1,7 @@
 # Adding one permutation to a transposition and a long cycle
 
+Zenodo: [doi:10.5281/zenodo.24200517](https://doi.org/10.5281/zenodo.24200517) (all versions).
+
 Yitzchak Shmalo
 
 Paper: [paper/main.pdf](paper/main.pdf) (source [paper/main.tex](paper/main.tex)).
